@@ -8,3 +8,4 @@ int main(void)
     sleep(15);
     return 0;
 }
+/* ЛР15: проверка синхронизации с GitHub */

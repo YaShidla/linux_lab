@@ -1,0 +1,795 @@
+execve("./microservices", ["./microservices"], 0x7fff63dbc768 /* 62 vars */) = 0
+clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14519 attached
+, child_tidptr=0x719eec965a10) = 14519
+[pid 14519] execve("/usr/local/sbin/zenity", ["zenity", "--calendar"], 0x7ffe86e0b048 /* 62 vars */) = -1 ENOENT (No such file or directory)
+[pid 14519] execve("/usr/local/bin/zenity", ["zenity", "--calendar"], 0x7ffe86e0b048 /* 62 vars */) = -1 ENOENT (No such file or directory)
+[pid 14518] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+[pid 14519] execve("/usr/sbin/zenity", ["zenity", "--calendar"], 0x7ffe86e0b048 /* 62 vars */strace: Process 14520 attached
+) = -1 ENOENT (No such file or directory)
+[pid 14518] <... clone resumed>, child_tidptr=0x719eec965a10) = 14520
+[pid 14519] execve("/usr/bin/zenity", ["zenity", "--calendar"], 0x7ffe86e0b048 /* 62 vars */ <unfinished ...>
+[pid 14518] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+[pid 14520] execve("/usr/local/sbin/firefox", ["firefox", "https://www.bsuir.by"], 0x7ffe86e0b048 /* 62 vars */strace: Process 14521 attached
+) = -1 ENOENT (No such file or directory)
+[pid 14520] execve("/usr/local/bin/firefox", ["firefox", "https://www.bsuir.by"], 0x7ffe86e0b048 /* 62 vars */) = -1 ENOENT (No such file or directory)
+[pid 14520] execve("/usr/sbin/firefox", ["firefox", "https://www.bsuir.by"], 0x7ffe86e0b048 /* 62 vars */) = -1 ENOENT (No such file or directory)
+[pid 14518] <... clone resumed>, child_tidptr=0x719eec965a10) = 14521
+[pid 14520] execve("/usr/bin/firefox", ["firefox", "https://www.bsuir.by"], 0x7ffe86e0b048 /* 62 vars */ <unfinished ...>
+[pid 14518] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14522 attached
+, child_tidptr=0x719eec965a10) = 14522
+[pid 14521] execve("/usr/bin/nautilus", ["nautilus", "/home/beablodd/Desktop/lab22"], 0x7ffe86e0b048 /* 62 vars */ <unfinished ...>
+[pid 14522] execve("/usr/bin/gnome-text-editor", ["gnome-text-editor", "/home/beablodd/Desktop/lab22/tas"...], 0x7ffe86e0b048 /* 62 vars */ <unfinished ...>
+[pid 14520] <... execve resumed>)       = 0
+[pid 14518] exit_group(0 <unfinished ...>
+[pid 14521] <... execve resumed>)       = 0
+[pid 14519] <... execve resumed>)       = 0
+[pid 14518] <... exit_group resumed>)   = ?
+[pid 14522] <... execve resumed>)       = 0
+[pid 14518] +++ exited with 0 +++
+[pid 14520] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14523 attached
+, child_tidptr=0x75c6239b0a10) = 14523
+[pid 14523] execve("/usr/bin/xdg-settings", ["xdg-settings", "get", "default-web-browser"], 0x589230455e28 /* 62 vars */) = 0
+[pid 14523] vfork(strace: Process 14524 attached
+ <unfinished ...>
+[pid 14524] execve("/usr/bin/xdg-mime", ["xdg-mime", "query", "default", "x-scheme-handler/http"], 0x5756ce40b028 /* 62 vars */ <unfinished ...>
+[pid 14523] <... vfork resumed>)        = 14524
+[pid 14523] wait4(-1 <unfinished ...>
+[pid 14524] <... execve resumed>)       = 0
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14525 attached
+, child_tidptr=0x74edbf063a10) = 14525
+[pid 14525] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14526 attached
+, child_tidptr=0x74edbf063a10) = 14526
+[pid 14526] exit_group(0)               = ?
+[pid 14525] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14527 attached
+ <unfinished ...>
+[pid 14526] +++ exited with 0 +++
+[pid 14525] <... clone resumed>, child_tidptr=0x74edbf063a10) = 14527
+[pid 14525] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14526, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14525] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14526
+[pid 14525] wait4(-1 <unfinished ...>
+[pid 14527] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c020b778 /* 62 vars */) = 0
+[pid 14527] exit_group(0)               = ?
+[pid 14527] +++ exited with 0 +++
+[pid 14525] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14527
+[pid 14525] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14527, si_uid=1000, si_status=0, si_utime=1 /* 0.01 s */, si_stime=1 /* 0.01 s */} ---
+[pid 14525] wait4(-1, 0x7ffd60f6cb2c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14525] exit_group(0)               = ?
+[pid 14525] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14525, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14525
+[pid 14524] wait4(-1, 0x7ffd60f6cc0c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14528 attached
+, child_tidptr=0x74edbf063a10) = 14528
+[pid 14528] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14529 attached
+, child_tidptr=0x74edbf063a10) = 14529
+[pid 14529] exit_group(0)               = ?
+[pid 14529] +++ exited with 0 +++
+[pid 14528] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14530 attached
+, child_tidptr=0x74edbf063a10) = 14530
+[pid 14528] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14529, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14528] wait4(-1 <unfinished ...>
+[pid 14530] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c020b778 /* 62 vars */ <unfinished ...>
+[pid 14528] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14529
+[pid 14528] wait4(-1 <unfinished ...>
+[pid 14530] <... execve resumed>)       = 0
+[pid 14530] exit_group(0)               = ?
+[pid 14530] +++ exited with 0 +++
+[pid 14528] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14530
+[pid 14528] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14530, si_uid=1000, si_status=0, si_utime=1 /* 0.01 s */, si_stime=1 /* 0.01 s */} ---
+[pid 14528] wait4(-1, 0x7ffd60f6cb2c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14528] exit_group(0)               = ?
+[pid 14528] +++ exited with 0 +++
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14528
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14528, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, 0x7ffd60f6cc0c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14534 attached
+, child_tidptr=0x74edbf063a10) = 14534
+[pid 14534] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14535 attached
+, child_tidptr=0x74edbf063a10) = 14535
+[pid 14534] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14536 attached
+, child_tidptr=0x74edbf063a10) = 14536
+[pid 14534] wait4(-1 <unfinished ...>
+[pid 14535] exit_group(0)               = ?
+[pid 14535] +++ exited with 0 +++
+[pid 14534] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14535
+[pid 14536] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c020b778 /* 62 vars */ <unfinished ...>
+[pid 14534] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14535, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14534] wait4(-1 <unfinished ...>
+[pid 14536] <... execve resumed>)       = 0
+[pid 14519] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x720b061ffce8, parent_tid=0x720b061ff990, exit_signal=0, stack=0x720b059ff000, stack_size=0x7ff780, tls=0x720b061ff6c0} => {parent_tid=[14537]}, 88) = 14537
+[pid 14519] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x720b059fece8, parent_tid=0x720b059fe990, exit_signal=0, stack=0x720b051fe000, stack_size=0x7ff780, tls=0x720b059fe6c0}strace: Process 14537 attached
+ => {parent_tid=[14538]}, 88) = 14538
+strace: Process 14538 attached
+[pid 14536] exit_group(0)               = ?
+[pid 14536] +++ exited with 0 +++
+[pid 14534] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14536
+[pid 14534] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14536, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14534] wait4(-1, 0x7ffd60f6cb2c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14534] exit_group(0)               = ?
+[pid 14534] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14534, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14534
+[pid 14524] wait4(-1, 0x7ffd60f6cc0c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14539 attached
+, child_tidptr=0x74edbf063a10) = 14539
+[pid 14539] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14540
+[pid 14539] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14540 attached
+, child_tidptr=0x74edbf063a10) = 14541
+[pid 14539] wait4(-1 <unfinished ...>
+[pid 14540] exit_group(0)               = ?
+[pid 14540] +++ exited with 0 +++
+[pid 14539] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14540
+[pid 14539] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14540, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14539] wait4(-1strace: Process 14541 attached
+ <unfinished ...>
+[pid 14541] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c020b778 /* 62 vars */) = 0
+[pid 14519] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x720b051fdce8, parent_tid=0x720b051fd990, exit_signal=0, stack=0x720b049fd000, stack_size=0x7ff780, tls=0x720b051fd6c0} => {parent_tid=[14542]}, 88) = 14542
+strace: Process 14542 attached
+[pid 14519] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x720b049fcce8, parent_tid=0x720b049fc990, exit_signal=0, stack=0x720b041fc000, stack_size=0x7ff780, tls=0x720b049fc6c0} => {parent_tid=[14543]}, 88) = 14543
+strace: Process 14543 attached
+[pid 14541] exit_group(0)               = ?
+[pid 14541] +++ exited with 0 +++
+[pid 14539] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14541
+[pid 14539] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14541, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14539] wait4(-1, 0x7ffd60f6cb2c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14539] exit_group(0)               = ?
+[pid 14539] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14539, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14539
+[pid 14524] wait4(-1, 0x7ffd60f6cc0c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14522] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x776b39dffce8, parent_tid=0x776b39dff990, exit_signal=0, stack=0x776b395ff000, stack_size=0x7ff780, tls=0x776b39dff6c0} => {parent_tid=[14544]}, 88) = 14544
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14545
+strace: Process 14544 attached
+[pid 14522] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x776b395fece8, parent_tid=0x776b395fe990, exit_signal=0, stack=0x776b38dfe000, stack_size=0x7ff780, tls=0x776b395fe6c0}strace: Process 14545 attached
+ => {parent_tid=[14546]}, 88) = 14546
+strace: Process 14546 attached
+[pid 14545] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14547
+strace: Process 14547 attached
+[pid 14545] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14548 attached
+, child_tidptr=0x74edbf063a10) = 14548
+[pid 14522] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x776b38dfdce8, parent_tid=0x776b38dfd990, exit_signal=0, stack=0x776b385fd000, stack_size=0x7ff780, tls=0x776b38dfd6c0}strace: Process 14549 attached
+ => {parent_tid=[14549]}, 88) = 14549
+[pid 14545] wait4(-1 <unfinished ...>
+[pid 14547] exit_group(0 <unfinished ...>
+[pid 14548] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c020b778 /* 62 vars */ <unfinished ...>
+[pid 14547] <... exit_group resumed>)   = ?
+[pid 14547] +++ exited with 0 +++
+[pid 14545] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14547
+[pid 14545] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14547, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14548] <... execve resumed>)       = 0
+[pid 14545] wait4(-1 <unfinished ...>
+[pid 14521] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7504e53ffce8, parent_tid=0x7504e53ff990, exit_signal=0, stack=0x7504e4bff000, stack_size=0x7ff780, tls=0x7504e53ff6c0} => {parent_tid=[14550]}, 88) = 14550
+[pid 14521] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7504e4bfece8, parent_tid=0x7504e4bfe990, exit_signal=0, stack=0x7504e43fe000, stack_size=0x7ff780, tls=0x7504e4bfe6c0} => {parent_tid=[14551]}, 88) = 14551
+strace: Process 14550 attached
+strace: Process 14551 attached
+[pid 14521] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7504dffffce8, parent_tid=0x7504dffff990, exit_signal=0, stack=0x7504df7ff000, stack_size=0x7ff780, tls=0x7504dffff6c0}strace: Process 14553 attached
+ <unfinished ...>
+[pid 14549] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x776b33fffce8, parent_tid=0x776b33fff990, exit_signal=0, stack=0x776b337ff000, stack_size=0x7ff780, tls=0x776b33fff6c0}strace: Process 14554 attached
+ => {parent_tid=[14554]}, 88) = 14554
+[pid 14521] <... clone3 resumed> => {parent_tid=[14553]}, 88) = 14553
+[pid 14548] exit_group(0)               = ?
+[pid 14548] +++ exited with 0 +++
+[pid 14545] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14548
+[pid 14545] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14548, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14545] wait4(-1, 0x7ffd60f6cb2c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14545] exit_group(0)               = ?
+[pid 14545] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14545, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14545
+[pid 14524] wait4(-1, 0x7ffd60f6cc0c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14555
+strace: Process 14555 attached
+[pid 14555] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14556
+strace: Process 14556 attached
+[pid 14555] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14557 attached
+, child_tidptr=0x74edbf063a10) = 14557
+[pid 14555] wait4(-1 <unfinished ...>
+[pid 14557] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c020b778 /* 62 vars */ <unfinished ...>
+[pid 14556] exit_group(0 <unfinished ...>
+[pid 14557] <... execve resumed>)       = 0
+[pid 14556] <... exit_group resumed>)   = ?
+[pid 14556] +++ exited with 0 +++
+[pid 14555] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14556
+[pid 14555] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14556, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14555] wait4(-1 <unfinished ...>
+[pid 14521] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7504df7fece8, parent_tid=0x7504df7fe990, exit_signal=0, stack=0x7504deffe000, stack_size=0x7ff780, tls=0x7504df7fe6c0} => {parent_tid=[14558]}, 88) = 14558
+strace: Process 14558 attached
+[pid 14557] exit_group(0)               = ?
+[pid 14557] +++ exited with 0 +++
+[pid 14555] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14557
+[pid 14555] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14557, si_uid=1000, si_status=0, si_utime=1 /* 0.01 s */, si_stime=0} ---
+[pid 14555] wait4(-1, 0x7ffd60f6cb2c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14555] exit_group(0)               = ?
+[pid 14555] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14555, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14555
+[pid 14524] wait4(-1, 0x7ffd60f6cc0c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14559
+strace: Process 14559 attached
+[pid 14559] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14560
+strace: Process 14560 attached
+[pid 14559] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14561
+[pid 14560] exit_group(0)               = ?
+[pid 14560] +++ exited with 0 +++
+[pid 14559] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14560, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+strace: Process 14561 attached
+[pid 14559] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14560
+[pid 14559] wait4(-1 <unfinished ...>
+[pid 14561] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c0222988 /* 62 vars */) = 0
+[pid 14550] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7504deffdce8, parent_tid=0x7504deffd990, exit_signal=0, stack=0x7504de7fd000, stack_size=0x7ff780, tls=0x7504deffd6c0} => {parent_tid=[14562]}, 88) = 14562
+strace: Process 14562 attached
+[pid 14544] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x776b331ffce8, parent_tid=0x776b331ff990, exit_signal=0, stack=0x776b329ff000, stack_size=0x7ff780, tls=0x776b331ff6c0} => {parent_tid=[14566]}, 88) = 14566
+strace: Process 14566 attached
+[pid 14550] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7504de7fcce8, parent_tid=0x7504de7fc990, exit_signal=0, stack=0x7504ddffc000, stack_size=0x7ff780, tls=0x7504de7fc6c0} => {parent_tid=[14567]}, 88) = 14567
+strace: Process 14567 attached
+[pid 14550] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7504ddffbce8, parent_tid=0x7504ddffb990, exit_signal=0, stack=0x7504dd7fb000, stack_size=0x7ff780, tls=0x7504ddffb6c0} => {parent_tid=[14568]}, 88) = 14568
+[pid 14522] exit_group(0)               = ?
+[pid 14566] +++ exited with 0 +++
+[pid 14554] +++ exited with 0 +++
+[pid 14544] +++ exited with 0 +++
+strace: Process 14568 attached
+[pid 14546] +++ exited with 0 +++
+[pid 14550] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7504dd7face8, parent_tid=0x7504dd7fa990, exit_signal=0, stack=0x7504dcffa000, stack_size=0x7ff780, tls=0x7504dd7fa6c0} => {parent_tid=[14569]}, 88) = 14569
+[pid 14549] +++ exited with 0 +++
+[pid 14522] +++ exited with 0 +++
+strace: Process 14569 attached
+** Message: 09:30:01.157: Connecting to org.freedesktop.Tracker3.Miner.Files
+[pid 14550] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7504dcff9ce8, parent_tid=0x7504dcff9990, exit_signal=0, stack=0x7504dc7f9000, stack_size=0x7ff780, tls=0x7504dcff96c0} => {parent_tid=[14570]}, 88) = 14570
+strace: Process 14570 attached
+[pid 14550] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7504cffffce8, parent_tid=0x7504cffff990, exit_signal=0, stack=0x7504cf7ff000, stack_size=0x7ff780, tls=0x7504cffff6c0} => {parent_tid=[14571]}, 88) = 14571
+strace: Process 14571 attached
+[pid 14561] exit_group(0)               = ?
+[pid 14561] +++ exited with 0 +++
+[pid 14559] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14561
+[pid 14559] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14561, si_uid=1000, si_status=0, si_utime=1 /* 0.01 s */, si_stime=0} ---
+[pid 14559] wait4(-1, 0x7ffd60f6cbec, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14559] exit_group(0)               = ?
+[pid 14559] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14559, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14559
+[pid 14524] wait4(-1, 0x7ffd60f6cccc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14572 attached
+, child_tidptr=0x74edbf063a10) = 14572
+[pid 14572] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14573
+[pid 14572] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14574
+[pid 14572] wait4(-1strace: Process 14573 attached
+strace: Process 14574 attached
+ <unfinished ...>
+[pid 14573] exit_group(0)               = ?
+[pid 14573] +++ exited with 0 +++
+[pid 14572] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14573
+[pid 14572] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14573, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14574] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c02229e8 /* 62 vars */ <unfinished ...>
+[pid 14572] wait4(-1 <unfinished ...>
+[pid 14574] <... execve resumed>)       = 0
+[pid 14521] exit_group(0)               = ?
+[pid 14571] +++ exited with 0 +++
+[pid 14570] +++ exited with 0 +++
+[pid 14562] +++ exited with 0 +++
+[pid 14569] +++ exited with 0 +++
+[pid 14568] +++ exited with 0 +++
+[pid 14567] +++ exited with 0 +++
+[pid 14551] +++ exited with 0 +++
+[pid 14550] +++ exited with 0 +++
+[pid 14558] +++ exited with 0 +++
+[pid 14553] +++ exited with 0 +++
+[pid 14521] +++ exited with 0 +++
+[pid 14537] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x720af7fffce8, parent_tid=0x720af7fff990, exit_signal=0, stack=0x720af77ff000, stack_size=0x7ff780, tls=0x720af7fff6c0} => {parent_tid=[14575]}, 88) = 14575
+[pid 14574] exit_group(0)               = ?
+[pid 14574] +++ exited with 0 +++
+strace: Process 14575 attached
+[pid 14572] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14574
+[pid 14572] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14574, si_uid=1000, si_status=0, si_utime=1 /* 0.01 s */, si_stime=0} ---
+[pid 14572] wait4(-1, 0x7ffd60f6cbec, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14572] exit_group(0)               = ?
+[pid 14572] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14572, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14572
+[pid 14524] wait4(-1, 0x7ffd60f6cccc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14576
+strace: Process 14576 attached
+[pid 14576] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14577 attached
+ <unfinished ...>
+[pid 14577] exit_group(0)               = ?
+[pid 14576] <... clone resumed>, child_tidptr=0x74edbf063a10) = 14577
+[pid 14576] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+[pid 14577] +++ exited with 0 +++
+[pid 14576] <... clone resumed>, child_tidptr=0x74edbf063a10) = 14578
+[pid 14576] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14577, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14576] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14577
+[pid 14576] wait4(-1strace: Process 14578 attached
+ <unfinished ...>
+[pid 14578] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c0222a48 /* 62 vars */) = 0
+[pid 14578] exit_group(0)               = ?
+[pid 14578] +++ exited with 0 +++
+[pid 14576] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14578
+[pid 14576] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14578, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14576] wait4(-1, 0x7ffd60f6cbec, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14576] exit_group(0)               = ?
+[pid 14576] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14576, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14576
+[pid 14524] wait4(-1, 0x7ffd60f6cccc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14579
+strace: Process 14579 attached
+[pid 14579] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14580 attached
+, child_tidptr=0x74edbf063a10) = 14580
+[pid 14579] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14581 attached
+, child_tidptr=0x74edbf063a10) = 14581
+[pid 14579] wait4(-1 <unfinished ...>
+[pid 14581] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c0222a48 /* 62 vars */ <unfinished ...>
+[pid 14580] exit_group(0)               = ?
+[pid 14580] +++ exited with 0 +++
+[pid 14579] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14580
+[pid 14579] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14580, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14579] wait4(-1 <unfinished ...>
+[pid 14581] <... execve resumed>)       = 0
+[pid 14581] exit_group(0)               = ?
+[pid 14581] +++ exited with 0 +++
+[pid 14579] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14581
+[pid 14579] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14581, si_uid=1000, si_status=0, si_utime=1 /* 0.01 s */, si_stime=0} ---
+[pid 14579] wait4(-1, 0x7ffd60f6cbec, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14579] exit_group(0)               = ?
+[pid 14579] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14579, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14579
+[pid 14524] wait4(-1, 0x7ffd60f6cccc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14582 attached
+, child_tidptr=0x74edbf063a10) = 14582
+[pid 14582] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14583 attached
+, child_tidptr=0x74edbf063a10) = 14583
+[pid 14582] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+[pid 14583] exit_group(0)               = ?
+[pid 14583] +++ exited with 0 +++
+[pid 14582] <... clone resumed>, child_tidptr=0x74edbf063a10) = 14584
+[pid 14582] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14583, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14582] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14583
+[pid 14582] wait4(-1strace: Process 14584 attached
+ <unfinished ...>
+[pid 14584] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c0222a98 /* 62 vars */) = 0
+[pid 14584] exit_group(0)               = ?
+[pid 14584] +++ exited with 0 +++
+[pid 14582] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14584
+[pid 14582] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14584, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14582] wait4(-1, 0x7ffd60f6cbec, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14582] exit_group(0)               = ?
+[pid 14582] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14582, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14582
+[pid 14524] wait4(-1, 0x7ffd60f6cccc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14585
+strace: Process 14585 attached
+[pid 14585] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14586
+[pid 14585] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14587
+[pid 14585] wait4(-1strace: Process 14586 attached
+strace: Process 14587 attached
+ <unfinished ...>
+[pid 14587] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c0222a98 /* 62 vars */ <unfinished ...>
+[pid 14586] exit_group(0)               = ?
+[pid 14586] +++ exited with 0 +++
+[pid 14585] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14586
+[pid 14585] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14586, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14585] wait4(-1 <unfinished ...>
+[pid 14587] <... execve resumed>)       = 0
+[pid 14519] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x720af77fece8, parent_tid=0x720af77fe990, exit_signal=0, stack=0x720af6ffe000, stack_size=0x7ff780, tls=0x720af77fe6c0}strace: Process 14588 attached
+ => {parent_tid=[14588]}, 88) = 14588
+[pid 14587] exit_group(0)               = ?
+[pid 14587] +++ exited with 0 +++
+[pid 14585] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14587
+[pid 14585] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14587, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14585] wait4(-1, 0x7ffd60f6cbec, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14585] exit_group(0)               = ?
+[pid 14585] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14585, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14585
+[pid 14524] wait4(-1, 0x7ffd60f6cccc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14590
+strace: Process 14590 attached
+[pid 14590] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14591
+[pid 14590] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14592
+[pid 14590] wait4(-1strace: Process 14591 attached
+strace: Process 14592 attached
+ <unfinished ...>
+[pid 14591] exit_group(0)               = ?
+[pid 14591] +++ exited with 0 +++
+[pid 14590] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14591
+[pid 14590] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14591, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14590] wait4(-1 <unfinished ...>
+[pid 14592] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c0222a98 /* 62 vars */) = 0
+[pid 14592] exit_group(0)               = ?
+[pid 14592] +++ exited with 0 +++
+[pid 14590] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14592
+[pid 14590] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14592, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14590] wait4(-1, 0x7ffd60f6cbec, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14590] exit_group(0)               = ?
+[pid 14590] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14590, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14590
+[pid 14524] wait4(-1, 0x7ffd60f6cccc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14593
+strace: Process 14593 attached
+[pid 14593] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14594
+[pid 14593] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14595
+[pid 14593] wait4(-1strace: Process 14594 attached
+strace: Process 14595 attached
+ <unfinished ...>
+[pid 14595] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c0222a98 /* 62 vars */ <unfinished ...>
+[pid 14594] exit_group(0)               = ?
+[pid 14594] +++ exited with 0 +++
+[pid 14595] <... execve resumed>)       = 0
+[pid 14593] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14594
+[pid 14593] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14594, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14593] wait4(-1 <unfinished ...>
+[pid 14595] exit_group(0)               = ?
+[pid 14595] +++ exited with 0 +++
+[pid 14593] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14595
+[pid 14593] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14595, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14593] wait4(-1, 0x7ffd60f6cbec, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14593] exit_group(0)               = ?
+[pid 14593] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14593, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14593
+[pid 14524] wait4(-1, 0x7ffd60f6cccc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14596
+strace: Process 14596 attached
+[pid 14596] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14597
+[pid 14596] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14598
+strace: Process 14597 attached
+[pid 14596] wait4(-1strace: Process 14598 attached
+ <unfinished ...>
+[pid 14597] exit_group(0 <unfinished ...>
+[pid 14598] execve("/usr/bin/tr", ["tr", "[:upper:]", "[:lower:]"], 0x5f91c0222a98 /* 62 vars */ <unfinished ...>
+[pid 14597] <... exit_group resumed>)   = ?
+[pid 14597] +++ exited with 0 +++
+[pid 14596] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14597
+[pid 14596] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14597, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14596] wait4(-1 <unfinished ...>
+[pid 14598] <... execve resumed>)       = 0
+[pid 14598] exit_group(0)               = ?
+[pid 14598] +++ exited with 0 +++
+[pid 14596] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14598
+[pid 14596] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14598, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14596] wait4(-1, 0x7ffd60f6cbec, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14596] exit_group(0)               = ?
+[pid 14596] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14596, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14596
+[pid 14524] wait4(-1, 0x7ffd60f6cccc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14599
+strace: Process 14599 attached
+[pid 14599] execve("/usr/bin/awk", ["awk", "-v", "mimetype=x-scheme-handler/http", "\n    BEGIN {\n        prefix=mime"..., "/usr/share//applications/ubuntu-"...], 0x5f91c020b988 /* 62 vars */) = 0
+[pid 14524] wait4(-1 <unfinished ...>
+[pid 14599] exit_group(0)               = ?
+[pid 14599] +++ exited with 0 +++
+[pid 14524] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14599
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14599, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, 0x7ffd60f6cccc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14601
+strace: Process 14601 attached
+[pid 14601] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14602
+strace: Process 14602 attached
+[pid 14602] execve("/usr/bin/basename", ["basename", "firefox_firefox.desktop"], 0x5f91c020b988 /* 62 vars */) = 0
+[pid 14602] exit_group(0)               = ?
+[pid 14602] +++ exited with 0 +++
+[pid 14601] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14602, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14601] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14602
+[pid 14601] wait4(-1, 0x7ffd60f6c45c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14601] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14607
+strace: Process 14607 attached
+[pid 14607] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14608 attached
+, child_tidptr=0x74edbf063a10) = 14608
+[pid 14607] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14609 attached
+, child_tidptr=0x74edbf063a10) = 14609
+[pid 14607] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14610
+[pid 14608] execve("/usr/bin/grep", ["grep", "-E", "^Exec(\\[[^]=]*])?=", "/var/lib/snapd/desktop/applicati"...], 0x5f91c020cf08 /* 62 vars */) = 0
+[pid 14607] wait4(-1strace: Process 14610 attached
+ <unfinished ...>
+[pid 14609] execve("/usr/bin/cut", ["cut", "-d=", "-f", "2-"], 0x5f91c020cf08 /* 62 vars */) = 0
+[pid 14608] exit_group(0)               = ?
+[pid 14608] +++ exited with 0 +++
+[pid 14607] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14608
+[pid 14607] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14608, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14607] wait4(-1 <unfinished ...>
+[pid 14610] exit_group(0)               = ?
+[pid 14610] +++ exited with 0 +++
+[pid 14607] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14610
+[pid 14607] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14610, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14607] wait4(-1 <unfinished ...>
+[pid 14609] exit_group(0)               = ?
+[pid 14609] +++ exited with 0 +++
+[pid 14607] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14609
+[pid 14607] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14609, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14607] wait4(-1, 0x7ffd60f6c1ac, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14607] exit_group(0)               = ?
+[pid 14607] +++ exited with 0 +++
+[pid 14601] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14607, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14601] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14607
+[pid 14601] wait4(-1, 0x7ffd60f6c28c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14601] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14611 attached
+, child_tidptr=0x74edbf063a10) = 14611
+[pid 14611] exit_group(0)               = ?
+[pid 14611] +++ exited with 0 +++
+[pid 14601] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14611, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14601] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14611
+[pid 14601] wait4(-1, 0x7ffd60f6c28c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14601] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x74edbf063a10) = 14612
+strace: Process 14612 attached
+[pid 14612] execve("/usr/bin/realpath", ["realpath", "--", "/"], 0x5f91c020cf08 /* 62 vars */) = 0
+[pid 14612] exit_group(0)               = ?
+[pid 14612] +++ exited with 0 +++
+[pid 14601] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14612, si_uid=1000, si_status=0, si_utime=1 /* 0.01 s */, si_stime=0} ---
+[pid 14601] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14612
+[pid 14601] wait4(-1, 0x7ffd60f6bdfc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14601] vfork(strace: Process 14613 attached
+ <unfinished ...>
+[pid 14613] execve("/usr/bin/realpath", ["realpath", "--", "/snap/bin/firefox"], 0x5f91c020cf08 /* 62 vars */ <unfinished ...>
+[pid 14601] <... vfork resumed>)        = 14613
+[pid 14601] wait4(-1 <unfinished ...>
+[pid 14613] <... execve resumed>)       = 0
+[pid 14613] exit_group(0)               = ?
+[pid 14613] +++ exited with 0 +++
+[pid 14601] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14613
+[pid 14601] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14613, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14601] wait4(-1, 0x7ffd60f6c0ec, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14601] exit_group(0)               = ?
+[pid 14601] +++ exited with 0 +++
+[pid 14524] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14601, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14524] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14601
+[pid 14524] wait4(-1, 0x7ffd60f6cafc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14524] exit_group(0)               = ?
+[pid 14524] +++ exited with 0 +++
+[pid 14523] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14524
+[pid 14523] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14524, si_uid=1000, si_status=0, si_utime=1 /* 0.01 s */, si_stime=0} ---
+[pid 14523] wait4(-1, 0x7ffeb7a72e4c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14523] exit_group(0)               = ?
+[pid 14523] +++ exited with 0 +++
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14523, si_uid=1000, si_status=0, si_utime=1 /* 0.01 s */, si_stime=0} ---
+[pid 14520] wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14523
+[pid 14520] wait4(-1, 0x7fff254d6e0c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14520] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x75c6239b0a10) = 14616
+strace: Process 14616 attached
+[pid 14616] execve("/usr/bin/gsettings", ["gsettings", "get", "org.gnome.shell", "favorite-apps"], 0x5892304567f8 /* 62 vars */) = 0
+[pid 14616] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7d8a66fffce8, parent_tid=0x7d8a66fff990, exit_signal=0, stack=0x7d8a667ff000, stack_size=0x7ffe80, tls=0x7d8a66fff6c0}strace: Process 14618 attached
+ => {parent_tid=[14618]}, 88) = 14618
+[pid 14616] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7d8a667fece8, parent_tid=0x7d8a667fe990, exit_signal=0, stack=0x7d8a65ffe000, stack_size=0x7ffe80, tls=0x7d8a667fe6c0}strace: Process 14619 attached
+ => {parent_tid=[14619]}, 88) = 14619
+[pid 14616] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7d8a65ffdce8, parent_tid=0x7d8a65ffd990, exit_signal=0, stack=0x7d8a657fd000, stack_size=0x7ffe80, tls=0x7d8a65ffd6c0}strace: Process 14620 attached
+ => {parent_tid=[14620]}, 88) = 14620
+[pid 14616] exit_group(0)               = ?
+[pid 14620] +++ exited with 0 +++
+[pid 14619] +++ exited with 0 +++
+[pid 14618] +++ exited with 0 +++
+[pid 14520] wait4(-1 <unfinished ...>
+[pid 14616] +++ exited with 0 +++
+[pid 14520] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14616
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14616, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14520] wait4(-1, 0x7fff254d6e6c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14520] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x75c6239b0a10) = 14621
+[pid 14520] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x75c6239b0a10) = 14622
+[pid 14520] wait4(-1strace: Process 14621 attached
+strace: Process 14622 attached
+ <unfinished ...>
+[pid 14621] exit_group(0)               = ?
+[pid 14621] +++ exited with 0 +++
+[pid 14520] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14621
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14621, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14520] wait4(-1 <unfinished ...>
+[pid 14622] execve("/usr/bin/grep", ["grep", "-q", "'firefox.desktop'"], 0x589230456bc8 /* 62 vars */) = 0
+[pid 14622] exit_group(1)               = ?
+[pid 14622] +++ exited with 1 +++
+[pid 14520] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 1}], 0, NULL) = 14622
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14622, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---
+[pid 14520] wait4(-1, 0x7fff254d6ffc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14520] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14623 attached
+, child_tidptr=0x75c6239b0a10) = 14623
+[pid 14623] execve("/usr/bin/gsettings", ["gsettings", "get", "com.canonical.Unity.Launcher", "favorites"], 0x589230456c28 /* 62 vars */) = 0
+[pid 14623] exit_group(1)               = ?
+[pid 14520] wait4(-1 <unfinished ...>
+[pid 14623] +++ exited with 1 +++
+[pid 14520] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 1}], 0, NULL) = 14623
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14623, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---
+[pid 14520] wait4(-1, 0x7fff254d6e6c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14520] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14624 attached
+, child_tidptr=0x75c6239b0a10) = 14624
+[pid 14520] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14625 attached
+, child_tidptr=0x75c6239b0a10) = 14625
+[pid 14624] exit_group(0)               = ?
+[pid 14520] wait4(-1 <unfinished ...>
+[pid 14625] execve("/usr/bin/grep", ["grep", "-q", "'application://firefox.desktop'"], 0x589230456038 /* 62 vars */ <unfinished ...>
+[pid 14624] +++ exited with 0 +++
+[pid 14520] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 14624
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14624, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14520] wait4(-1 <unfinished ...>
+[pid 14625] <... execve resumed>)       = 0
+[pid 14625] exit_group(1)               = ?
+[pid 14625] +++ exited with 1 +++
+[pid 14520] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 1}], 0, NULL) = 14625
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14625, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---
+[pid 14520] wait4(-1, 0x7fff254d6ffc, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14520] clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLDstrace: Process 14626 attached
+, child_tidptr=0x75c6239b0a10) = 14626
+[pid 14626] execve("/usr/bin/gsettings", ["gsettings", "get", "org.mate.panel", "object-id-list"], 0x589230456c98 /* 62 vars */) = 0
+[pid 14626] exit_group(1)               = ?
+[pid 14520] wait4(-1 <unfinished ...>
+[pid 14626] +++ exited with 1 +++
+[pid 14520] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 1}], 0, NULL) = 14626
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14626, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---
+[pid 14520] wait4(-1, 0x7fff254d6e6c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14520] vfork(strace: Process 14627 attached
+ <unfinished ...>
+[pid 14627] execve("/usr/bin/which", ["which", "qdbus"], 0x589230456768 /* 62 vars */ <unfinished ...>
+[pid 14520] <... vfork resumed>)        = 14627
+[pid 14520] wait4(-1 <unfinished ...>
+[pid 14627] <... execve resumed>)       = 0
+[pid 14627] exit_group(1)               = ?
+[pid 14627] +++ exited with 1 +++
+[pid 14520] <... wait4 resumed>, [{WIFEXITED(s) && WEXITSTATUS(s) == 1}], 0, NULL) = 14627
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14627, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---
+[pid 14520] wait4(-1, 0x7fff254d6f7c, WNOHANG, NULL) = -1 ECHILD (No child processes)
+[pid 14520] execve("/snap/bin/firefox", ["/snap/bin/firefox", "https://www.bsuir.by"], 0x589230455e28 /* 62 vars */) = 0
+[pid 14520] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7a2f57b3fce8, parent_tid=0x7a2f57b3f990, exit_signal=0, stack=0x7a2f5733f000, stack_size=0x7fff40, tls=0x7a2f57b3f6c0}strace: Process 14628 attached
+ => {parent_tid=[14628]}, 88) = 14628
+[pid 14520] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7a2f5733ece8, parent_tid=0x7a2f5733e990, exit_signal=0, stack=0x7a2f56b3e000, stack_size=0x7fff40, tls=0x7a2f5733e6c0}strace: Process 14629 attached
+ => {parent_tid=[14629]}, 88) = 14629
+[pid 14520] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7a2f56b3dce8, parent_tid=0x7a2f56b3d990, exit_signal=0, stack=0x7a2f5633d000, stack_size=0x7fff40, tls=0x7a2f56b3d6c0}strace: Process 14630 attached
+ => {parent_tid=[14630]}, 88) = 14630
+[pid 14628] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14628] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14628] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14628] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14520] execve("/snap/snapd/current/usr/bin/snap", ["/snap/bin/firefox", "https://www.bsuir.by"], 0xb091e639400 /* 62 vars */ <unfinished ...>
+[pid 14628] +++ exited with 0 +++
+[pid 14629] +++ exited with 0 +++
+[pid 14630] +++ exited with 0 +++
+[pid 14520] <... execve resumed>)       = 0
+[pid 14520] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7d81754ff910, parent_tid=0x7d81754ff910, exit_signal=0, stack=0x7d8174cff000, stack_size=0x7fff00, tls=0x7d81754ff640} => {parent_tid=[14632]}, 88) = 14632
+strace: Process 14632 attached
+[pid 14520] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7d8174cfe910, parent_tid=0x7d8174cfe910, exit_signal=0, stack=0x7d81744fe000, stack_size=0x7fff00, tls=0x7d8174cfe640} => {parent_tid=[14633]}, 88) = 14633
+strace: Process 14633 attached
+[pid 14520] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7d816ffff910, parent_tid=0x7d816ffff910, exit_signal=0, stack=0x7d816f7ff000, stack_size=0x7fff00, tls=0x7d816ffff640} => {parent_tid=[14634]}, 88) = 14634
+strace: Process 14634 attached
+[pid 14520] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7d816f7fe910, parent_tid=0x7d816f7fe910, exit_signal=0, stack=0x7d816effe000, stack_size=0x7fff00, tls=0x7d816f7fe640}strace: Process 14635 attached
+ => {parent_tid=[14635]}, 88) = 14635
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14519] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x720af6d3ece8, parent_tid=0x720af6d3e990, exit_signal=0, stack=0x720af653e000, stack_size=0x7ff780, tls=0x720af6d3e6c0} <unfinished ...>
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14519] <... clone3 resumed> => {parent_tid=[14637]}, 88) = 14637
+strace: Process 14637 attached
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14519] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x720af61ffce8, parent_tid=0x720af61ff990, exit_signal=0, stack=0x720af59ff000, stack_size=0x7ff780, tls=0x720af61ff6c0} => {parent_tid=[14638]}, 88) = 14638
+strace: Process 14638 attached
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14520] waitid(P_PIDFD, 10, NULL, WEXITED, NULL) = -1 ECHILD (No child processes)
+[pid 14520] pidfd_send_signal(10, 0, NULL, 0) = 0
+[pid 14520] clone(child_stack=NULL, flags=CLONE_VM|CLONE_PIDFD|CLONE_VFORKstrace: Process 14639 attached
+ <unfinished ...>
+[pid 14639] exit_group(0)               = ?
+[pid 14520] <... clone resumed>, parent_tid=[11]) = 14639
+[pid 14639] +++ exited with 0 +++
+[pid 14520] waitid(P_PIDFD, 11, NULL, WEXITED|__WCLONE, NULL) = 0
+[pid 14520] clone(child_stack=NULL, flags=CLONE_VM|CLONE_PIDFD|CLONE_VFORK|SIGCHLDstrace: Process 14640 attached
+ <unfinished ...>
+[pid 14640] execve("/snap/snapd/28332/usr/lib/snapd/snap-seccomp", ["/snap/snapd/28332/usr/lib/snapd/"..., "version-info"], 0xc000147600 /* 62 vars */ <unfinished ...>
+[pid 14520] <... clone resumed>, parent_tid=[12]) = 14640
+[pid 14640] <... execve resumed>)       = 0
+[pid 14520] waitid(P_PIDFD, 12 <unfinished ...>
+[pid 14640] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7792349ff910, parent_tid=0x7792349ff910, exit_signal=0, stack=0x7792341ff000, stack_size=0x7fff00, tls=0x7792349ff640}strace: Process 14641 attached
+ => {parent_tid=[14641]}, 88) = 14641
+[pid 14640] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7792341be910, parent_tid=0x7792341be910, exit_signal=0, stack=0x7792339be000, stack_size=0x7fff00, tls=0x7792341be640}strace: Process 14642 attached
+ => {parent_tid=[14642]}, 88) = 14642
+[pid 14640] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7792339bd910, parent_tid=0x7792339bd910, exit_signal=0, stack=0x7792331bd000, stack_size=0x7fff00, tls=0x7792339bd640}strace: Process 14643 attached
+ => {parent_tid=[14643]}, 88) = 14643
+[pid 14640] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7792331bc910, parent_tid=0x7792331bc910, exit_signal=0, stack=0x7792329bc000, stack_size=0x7fff00, tls=0x7792331bc640}strace: Process 14644 attached
+ => {parent_tid=[14644]}, 88) = 14644
+[pid 14640] exit_group(0)               = ?
+[pid 14641] +++ exited with 0 +++
+[pid 14643] +++ exited with 0 +++
+[pid 14644] +++ exited with 0 +++
+[pid 14642] +++ exited with 0 +++
+[pid 14640] +++ exited with 0 +++
+[pid 14520] <... waitid resumed>, {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14640, si_uid=1000, si_status=0, si_utime=0, si_stime=0}, WEXITED, {ru_utime={tv_sec=0, tv_usec=9067}, ru_stime={tv_sec=0, tv_usec=3627}, ...}) = 0
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14640, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14520] clone(child_stack=NULL, flags=CLONE_VM|CLONE_PIDFD|CLONE_VFORK|SIGCHLDstrace: Process 14645 attached
+ <unfinished ...>
+[pid 14645] execve("/usr/bin/getent", ["/usr/bin/getent", "passwd", "1000"], 0xc0005cec00 /* 62 vars */ <unfinished ...>
+[pid 14520] <... clone resumed>, parent_tid=[13]) = 14645
+[pid 14520] waitid(P_PIDFD, 13 <unfinished ...>
+[pid 14645] <... execve resumed>)       = 0
+[pid 14645] exit_group(0)               = ?
+[pid 14645] +++ exited with 0 +++
+[pid 14520] <... waitid resumed>, {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14645, si_uid=1000, si_status=0, si_utime=0, si_stime=0}, WEXITED, {ru_utime={tv_sec=0, tv_usec=2893}, ru_stime={tv_sec=0, tv_usec=2893}, ...}) = 0
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14645, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14520] clone(child_stack=NULL, flags=CLONE_VM|CLONE_PIDFD|CLONE_VFORK|SIGCHLDstrace: Process 14646 attached
+ <unfinished ...>
+[pid 14646] execve("/usr/bin/getent", ["/usr/bin/getent", "passwd", "1000"], 0xc0005cf000 /* 62 vars */ <unfinished ...>
+[pid 14520] <... clone resumed>, parent_tid=[13]) = 14646
+[pid 14632] tgkill(14520, 14520, SIGURG <unfinished ...>
+[pid 14646] <... execve resumed>)       = 0
+[pid 14632] <... tgkill resumed>)       = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14520] waitid(P_PIDFD, 13 <unfinished ...>
+[pid 14646] exit_group(0)               = ?
+[pid 14646] +++ exited with 0 +++
+[pid 14520] <... waitid resumed>, {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14646, si_uid=1000, si_status=0, si_utime=0, si_stime=0}, WEXITED, {ru_utime={tv_sec=0, tv_usec=4387}, ru_stime={tv_sec=0, tv_usec=0}, ...}) = 0
+[pid 14520] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14646, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14520] clone(child_stack=NULL, flags=CLONE_VM|CLONE_PIDFD|CLONE_VFORK|SIGCHLDstrace: Process 14647 attached
+ <unfinished ...>
+[pid 14647] execve("/usr/bin/getent", ["/usr/bin/getent", "passwd", "1000"], 0xc0005cf200 /* 62 vars */ <unfinished ...>
+[pid 14520] <... clone resumed>, parent_tid=[13]) = 14647
+[pid 14632] tgkill(14520, 14520, SIGURG) = 0
+[pid 14520] --- SIGURG {si_signo=SIGURG, si_code=SI_TKILL, si_pid=14520, si_uid=1000} ---
+[pid 14647] <... execve resumed>)       = 0
+[pid 14520] waitid(P_PIDFD, 13 <unfinished ...>
+[pid 14647] exit_group(0)               = ?
+[pid 14647] +++ exited with 0 +++
+[pid 14634] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14647, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14520] <... waitid resumed>, {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14647, si_uid=1000, si_status=0, si_utime=0, si_stime=0}, WEXITED, {ru_utime={tv_sec=0, tv_usec=4816}, ru_stime={tv_sec=0, tv_usec=0}, ...}) = 0
+[pid 14520] clone(child_stack=NULL, flags=CLONE_VM|CLONE_PIDFD|CLONE_VFORK|SIGCHLDstrace: Process 14648 attached
+ <unfinished ...>
+[pid 14648] execve("/usr/bin/getent", ["/usr/bin/getent", "passwd", "1000"], 0xc0005cf600 /* 62 vars */ <unfinished ...>
+[pid 14520] <... clone resumed>, parent_tid=[13]) = 14648
+[pid 14648] <... execve resumed>)       = 0
+[pid 14634] waitid(P_PIDFD, 13 <unfinished ...>
+[pid 14648] exit_group(0)               = ?
+[pid 14648] +++ exited with 0 +++
+[pid 14634] <... waitid resumed>, {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14648, si_uid=1000, si_status=0, si_utime=0, si_stime=0}, WEXITED, {ru_utime={tv_sec=0, tv_usec=4170}, ru_stime={tv_sec=0, tv_usec=3336}, ...}) = 0
+[pid 14634] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=14648, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+[pid 14520] execve("/snap/snapd/28332/usr/lib/snapd/snap-confine", ["/snap/snapd/28332/usr/lib/snapd/"..., "--base", "core24", "snap.firefox.firefox", "/usr/lib/snapd/snap-exec", "firefox.firefox", "https://www.bsuir.by"], 0xc0001e8588 /* 80 vars */ <unfinished ...>
+[pid 14635] +++ exited with 0 +++
+[pid 14633] +++ exited with 0 +++
+[pid 14634] +++ exited with 0 +++
+[pid 14632] +++ exited with 0 +++
+[pid 14520] <... execve resumed>)       = 0
+snap-confine is packaged without necessary permissions and cannot continue
+required permitted capability cap_dac_override not found in current capabilities:
+  cap_wake_alarm=i
+[pid 14520] exit_group(1)               = ?
+[pid 14520] +++ exited with 1 +++
+libEGL warning: failed to get driver name for fd -1
+
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+libEGL warning: failed to get driver name for fd -1
+
+MESA: error: ZINK: failed to choose pdev
+libEGL warning: egl: failed to create dri2 screen
+[pid 14519] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x720aebfffce8, parent_tid=0x720aebfff990, exit_signal=0, stack=0x720aeb7ff000, stack_size=0x7ff780, tls=0x720aebfff6c0}strace: Process 14652 attached
+ => {parent_tid=[14652]}, 88) = 14652
+[pid 14519] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x720aeb7fece8, parent_tid=0x720aeb7fe990, exit_signal=0, stack=0x720aeaffe000, stack_size=0x7ff780, tls=0x720aeb7fe6c0}strace: Process 14653 attached
+ => {parent_tid=[14653]}, 88) = 14653
+[pid 14519] clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x720aeaffdce8, parent_tid=0x720aeaffd990, exit_signal=0, stack=0x720aea7fd000, stack_size=0x7ff780, tls=0x720aeaffd6c0}strace: Process 14654 attached
+ => {parent_tid=[14654]}, 88) = 14654
+strace: Process 14519 detached
+strace: Process 14575 detached
+strace: Process 14588 detached
+strace: Process 14537 detached
+strace: Process 14538 detached
+strace: Process 14542 detached
+strace: Process 14543 detached
+strace: Process 14637 detached
+strace: Process 14638 detached
+strace: Process 14653 detached
+strace: Process 14654 detached
+strace: Process 14652 detached
